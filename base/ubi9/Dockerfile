@@ -27,7 +27,7 @@ RUN mkdir -p /home/tooling/
 ## add epel repos so that p7zip p7zip-plugins stow can be found
 RUN dnf install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm && \
     dnf install -y diffutils git git-lfs iproute jq less lsof man nano procps p7zip p7zip-plugins \
-        perl-Digest-SHA net-tools openssh-clients rsync socat sudo time vim wget zip stow && \
+        perl-Digest-SHA net-tools openssh-clients rsync socat sudo time vim wget xz zip zstd stow && \
     dnf update -y && \
     dnf clean all
 
