@@ -35,7 +35,7 @@ RUN \
         diffutils git git-lfs iproute jq less lsof man nano procps \
         p7zip p7zip-plugins perl-Digest-SHA net-tools \
         openssh-clients openssl ripgrep rsync socat sudo \
-        time vim wget zip && \
+        time vim wget xz zip zstd && \
     \
     dnf clean all
 
